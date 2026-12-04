@@ -54,4 +54,5 @@ src/
 
 ## Autor
 
-Aluno: **SEU NOME COMPLETO**
+Aluno: João Pedro Batista
+
